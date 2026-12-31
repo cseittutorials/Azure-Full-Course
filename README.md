@@ -19,21 +19,21 @@ Whether you are starting from zero cloud knowledge or preparing for real-world A
 
 | Part | Topic | Notes Link |
 | :--- | :--- | :--- |
-| **Part 1** | ☁️ Introduction to Cloud Computing | [View Notes](./Part 1 Introduction to Cloud.md) |
-| **Part 2** | 🔷 Introduction to Microsoft Azure | [View Notes](./Part 2 Introduction to Azure Cloud.md) |
-| **Part 3** | 🆓 Azure Free Tier Account & Cost Management | [View Notes](./Part 3 Azure Free Tier Account.md) |
-| **Part 4** | 📦 Azure Resources & Resource Manager (ARM) | [View Notes](./04-azure-resources-and-arm.md) |
-| **Part 5** | 💻 Azure Virtual Machines (VMs & VMSS) | [View Notes](./05-virtual-machines.md) |
-| **Part 6** | 🌐 Azure Networking Services (VNet, NSG, Load Balancer) | [View Notes](./06-networking-services.md) |
-| **Part 7** | 🔧 Azure Compute Services (App Service, Functions, Containers) | [View Notes](./07-compute-services.md) |
-| **Part 8** | 🗄️ Azure Storage Services (Blob, Files, Queue, Table) | [View Notes](./08-storage-services.md) |
-| **Part 9** | 🗃️ Azure Database Services (SQL, Cosmos DB, PostgreSQL/MySQL) | [View Notes](./09-database-services.md) |
-| **Part 10** | 🛡️ Azure Security Services  (Defender, Key Vault, Firewall) | [View Notes](./Part 10: Azure Security Services.md) |
-| **Part 11** | 🔐 Identity & Access Management  (Entra ID, RBAC, Managed Identities) | [View Notes](./Part 11: Azure IAM.md) |
-| **Part 12** | 📊 Azure Monitor Services (Monitor, Log Analytics, App Insights) | [View Notes](./12-monitor-services.md) |
-| **Part 13** | 🚀 Azure DevOps (Boards, Repos, Pipelines, Artifacts) | [View Notes](./13-azure-devops.md) |
-| **Part 14** | 🔄 Azure Data Factory (ETL/ELT Pipelines & Triggers) | [View Notes](./14-azure-data-factory.md) |
-| **Part 15** | ⚡ Azure Databricks (Spark, Delta Lake, Analytics) | [View Notes](./15-azure-databricks.md) |
+| **Part 1** | ☁️ Introduction to Cloud Computing | [View Notes](./Part%201%20Introduction%20to%20Cloud.md) |
+| **Part 2** | 🔷 Introduction to Microsoft Azure | [View Notes](./Part%202%20Introduction%20to%20Azure%20Cloud.md) |
+| **Part 3** | 🆓 Azure Free Tier Account & Cost Management | [View Notes](./Part%203%20Azure%20Free%20Tier%20Account.md) |
+| **Part 4** | 📦 Azure Resources & Resource Manager (ARM) | [View Notes](./Part%204%20Azure%20Resources%2C%20Resource%20Group%2C%20Resource%20Manager.md) |
+| **Part 5** | 💻 Azure Virtual Machines (VMs & VMSS) | [View Notes](./Part%205%20Azure%20Virtual%20Machine.md) |
+| **Part 6** | 🌐 Azure Networking Services (VNet, NSG, Load Balancer) | [View Notes](./Part%206%20Azure%20Networking%20Services.md) |
+| **Part 7** | 🔧 Azure Compute Services (App Service, Functions, Containers) | [View Notes](./Part%207%3A%20Azure%20Compute%20Services.md) |
+| **Part 8** | 🗄️ Azure Storage Services (Blob, Files, Queue, Table) | [View Notes](./Part%208%3A%20Azure%20Storage%20Services.md) |
+| **Part 9** | 🗃️ Azure Database Services (SQL, Cosmos DB, PostgreSQL/MySQL) | [View Notes](./Part%209%3A%20Azure%20Database%20Services.md) |
+| **Part 10** | 🛡️ Azure Security Services (Defender, Key Vault, Firewall) | [View Notes](./Part%2010%3A%20Azure%20Security%20Services.md) |
+| **Part 11** | 🔐 Identity & Access Management (Entra ID, RBAC, Managed Identities) | [View Notes](./Part%2011%3A%20Azure%20IAM.md) |
+| **Part 12** | 📊 Azure Monitor Services (Monitor, Log Analytics, App Insights) | [View Notes](./Part%2012%3A%20Azure%20Monitor%20Services.md) |
+| **Part 13** | 🚀 Azure DevOps (Boards, Repos, Pipelines, Artifacts) | [View Notes](./Part%2013%3A%20Azure%20DevOps.md) |
+| **Part 14** | 🔄 Azure Data Factory (ETL/ELT Pipelines & Triggers) | [View Notes](./Part%2014%3A%20Azure%20Data%20Factory.md) |
+| **Part 15** | ⚡ Azure Databricks (Spark, Delta Lake, Analytics) | [View Notes](./Part%2015%20Azure%20Databricks.md) |
 
 > *Note: More parts and real-world hands-on project notes will be updated here regularly.*
 
