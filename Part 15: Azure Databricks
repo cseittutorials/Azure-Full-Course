@@ -1,0 +1,32 @@
+## ⚡ Part 15: **Azure Databricks**
+
+Azure Databricks is a unified Apache Spark–based analytics and lakehouse platform for large-scale ETL, SQL warehousing, streaming, and AI/ML.
+
+---
+
+### 🔹 **1. Lakehouse Core (Delta Lake & Unity Catalog)**
+
+- **Delta Lake** – ACID transactions, schema enforcement/evolution, time travel, and clustering
+- **Unity Catalog** – Centralized governance, lineage, and fine-grained access across tables, volumes, and models
+
+---
+
+### 🔹 **2. Compute & Orchestration**
+
+- **Job Clusters** – Ephemeral clusters spun up per scheduled run for cost efficiency
+- **All-Purpose Clusters & SQL Warehouses** – Interactive notebooks and BI analytics
+- **Jobs / Lakeflow Workflows** – Multi-task DAGs with retries, parameters, and alerts
+
+> 🔧 Use **Delta Lake** with the **Medallion Architecture** (Bronze raw, Silver cleansed, Gold curated) for auditable pipelines.
+
+---
+
+### 📌 Best Practices
+
+- Enable auto-termination and sensible autoscaling caps on interactive clusters
+- Separate ingestion, transformation, and serving into modular notebooks/wheels
+- Track data quality checks and row-count anomalies before publishing Gold tables
+
+---
+
+> ✅ Combining Delta Lake reliability with Unity Catalog governance scales analytics safely from prototype to enterprise.
