@@ -1,242 +1,64 @@
-# 🌥️ Azure Cloud & DevOps - Complete Learning from Zero to Hero
+# 🌥️ Azure Cloud & DevOps — Complete Learning from Zero to Hero
 
-Welcome to the 30-Part Azure Learning Plan — a hands-on roadmap to master Azure fundamentals, services, DevOps, and real-world projects.
+Welcome to the **30-Part Azure Learning Plan** — a structured, beginner-friendly, hands-on roadmap to master **Microsoft Azure fundamentals, core services, DevOps, security, and Data Engineering** from scratch.
+
+Whether you are starting from zero cloud knowledge or preparing for real-world Azure projects and interviews, these notes are organized step-by-step for easy learning and quick revision.
 
 ---
 
-## ☁️ Part 1: Introduction to Cloud
-<ul>
-  <li>What is Cloud Computing?</li>
-  <li>Types of Clouds (Public, Private, Hybrid)</li>
-  <li>Benefits of Cloud Adoption</li>
-  <li>Key Terminologies: Scalability, Elasticity, High Availability</li>
-</ul>
+## 🎯 What You Will Learn
+- Core **Cloud Computing** concepts and **Microsoft Azure** global infrastructure
+- Managing **Virtual Machines**, **Networking**, **Compute**, and **Storage** services
+- Working with **Azure Databases**, **IAM (Entra ID / RBAC)**, **Security**, and **Monitoring**
+- Implementing CI/CD pipelines with **Azure DevOps**
+- Building modern data workflows using **Azure Data Factory** and **Azure Databricks**
 
-## 🔷 Part 2: Introduction to Azure
-<ul>
-  <li>Overview of Microsoft Azure</li>
-  <li>Key Azure Services</li>
-  <li>Global Infrastructure (Regions, Availability Zones)</li>
-</ul>
+---
 
-## 🆓 Part 3: Azure Free Tier Account
-<ul>
-  <li>Setting up a Free Azure Account</li>
-  <li>Understanding Free Tier Limits</li>
-  <li>Cost Management & Budgets</li>
-</ul>
+## 📚 Course Roadmap & Notes
 
-## 📦 Part 4: Azure Resources
-<ul>
-  <li>Understanding Azure Resources</li>
-  <li>Resource Groups</li>
-  <li>Azure Resource Manager (ARM) Overview</li>
-</ul>
+| Part | Topic | Notes Link |
+| :--- | :--- | :--- |
+| **Part 1** | ☁️ Introduction to Cloud Computing | [View Notes](./01-intro-to-cloud.md) |
+| **Part 2** | 🔷 Introduction to Microsoft Azure | [View Notes](./02-intro-to-azure.md) |
+| **Part 3** | 🆓 Azure Free Tier Account & Cost Management | [View Notes](./03-free-tier-and-cost-management.md) |
+| **Part 4** | 📦 Azure Resources & Resource Manager (ARM) | [View Notes](./04-azure-resources-and-arm.md) |
+| **Part 5** | 💻 Azure Virtual Machines (VMs & VMSS) | [View Notes](./05-virtual-machines.md) |
+| **Part 6** | 🌐 Azure Networking Services (VNet, NSG, Load Balancer) | [View Notes](./06-networking-services.md) |
+| **Part 7** | 🔧 Azure Compute Services (App Service, Functions, Containers) | [View Notes](./07-compute-services.md) |
+| **Part 8** | 🗄️ Azure Storage Services (Blob, Files, Queue, Table) | [View Notes](./08-storage-services.md) |
+| **Part 9** | 🗃️ Azure Database Services (SQL, Cosmos DB, PostgreSQL/MySQL) | [View Notes](./09-database-services.md) |
+| **Part 10** | 🔐 Identity & Access Management (Entra ID, RBAC, Managed Identities) | [View Notes](./10-iam-services.md) |
+| **Part 11** | 🛡️ Azure Security Services (Defender, Key Vault, Firewall) | [View Notes](./11-security-services.md) |
+| **Part 12** | 📊 Azure Monitor Services (Monitor, Log Analytics, App Insights) | [View Notes](./12-monitor-services.md) |
+| **Part 13** | 🚀 Azure DevOps (Boards, Repos, Pipelines, Artifacts) | [View Notes](./13-azure-devops.md) |
+| **Part 14** | 🔄 Azure Data Factory (ETL/ELT Pipelines & Triggers) | [View Notes](./14-azure-data-factory.md) |
+| **Part 15** | ⚡ Azure Databricks (Spark, Delta Lake, Analytics) | [View Notes](./15-azure-databricks.md) |
 
-## 💻 Part 5: Azure Virtual Machines
-<ul>
-  <li>Creating and Configuring VMs</li>
-  <li>Connecting via SSH or RDP</li>
-  <li>VM Scale Sets</li>
-  <li>Hosting Basic Applications</li>
-</ul>
+> *Note: More parts and real-world hands-on project notes will be updated here regularly.*
 
-## 🌐 Part 6: Azure Networking Services
-<ul>
-  <li>Virtual Networks</li>
-  <li>Subnets, NSGs, ASGs</li>
-  <li>Load Balancers & App Gateway</li>
-  <li>VPN Gateway & VNet Peering</li>
-</ul>
+---
 
-## 🔧 Part 7: Azure Compute Services
-<ul>
-  <li>Overview of Azure Compute Options</li>
-  <li>Azure App Services</li>
-  <li>Azure Functions</li>
-  <li>Azure Container Instances</li>
-</ul>
+## 🛠️ Prerequisites
+- No prior cloud experience required!
+- A free **Microsoft Azure Account** (to follow along with hands-on labs).
+- A **GitHub Account** to fork/star this repo and track your progress.
+- Basic familiarity with computers and the internet.
 
-## 🗄️ Part 8: Azure Storage Services
-<ul>
-  <li>Types of Storage (Blob, Table, Queue, File)</li>
-  <li>Access Tiers & Lifecycle Management</li>
-  <li>Securing and Monitoring Storage</li>
-</ul>
+---
 
-## 🧮 Part 9: Azure Database Services
-<ul>
-  <li>Azure SQL Database</li>
-  <li>Cosmos DB</li>
-  <li>PostgreSQL & MySQL on Azure</li>
-  <li>Backup & Restore</li>
-</ul>
+## 🚀 How to Use This Repository
+1. **Follow in order:** Start from **Part 1** if you are completely new to Cloud Computing.
+2. **Practice hands-on:** Set up a budget alert in **Part 3** before creating any cloud resources.
+3. **Clean up resources:** Always delete unused Resource Groups after practicing to avoid unexpected charges.
+4. **Bookmark or Star ⭐** this repository to keep track of new modules as they are added.
 
-## 🧠 Part 10: Azure AI/ML
-<ul>
-  <li>Introduction to Azure AI Services</li>
-  <li>Azure Cognitive Services</li>
-  <li>Azure Machine Learning Studio</li>
-  <li>Real-world Use Cases</li>
-</ul>
+---
 
-## 📊 Part 11: Azure Monitoring Services
-<ul>
-  <li>Azure Monitor</li>
-  <li>Azure Application Insights</li>
-  <li>Azure Log Analytics</li>
-  <li>Setting Alerts</li>
-</ul>
+## 🤝 Contributing & Feedback
+Found a typo or want to suggest a topic? Feel free to open an **Issue** or submit a **Pull Request**.
 
-## 🔐 Part 12: Azure Security Services
-<ul>
-  <li>Azure Security Center</li>
-  <li>Defender for Cloud</li>
-  <li>Azure Firewall</li>
-  <li>Azure Bastion</li>
-</ul>
+---
 
-## ⚡ Part 13: Azure Serverless
-<ul>
-  <li>What is Serverless?</li>
-  <li>Azure Functions in Action</li>
-  <li>Event Grid & Logic Apps</li>
-  <li>Use Cases for Serverless</li>
-</ul>
-
-## 👥 Part 14: Azure IAM
-<ul>
-  <li>Identity and Access Management</li>
-  <li>Azure Active Directory</li>
-  <li>Role-Based Access Control (RBAC)</li>
-  <li>Conditional Access</li>
-</ul>
-
-## 💻 Part 15: Azure CLI
-<ul>
-  <li>Installing and Using Azure CLI</li>
-  <li>Creating and Managing Resources</li>
-  <li>Scripting with CLI</li>
-  <li>Comparison with Portal & ARM</li>
-</ul>
-
-## 🛠️ Part 16: Azure Resource Manager
-<ul>
-  <li>ARM Templates</li>
-  <li>Deploying Infrastructure as Code</li>
-  <li>Bicep vs ARM</li>
-  <li>Linked Templates & Resource Locks</li>
-</ul>
-
-## 🔄 Part 17: Azure ETL Tool (ADF)
-<ul>
-  <li>Introduction to Azure Data Factory</li>
-  <li>Building Pipelines</li>
-  <li>Data Ingestion & Transformation</li>
-  <li>Integration Runtime</li>
-</ul>
-
-## 📈 Part 18: Azure Analytics Platform (Databricks)
-<ul>
-  <li>Azure Databricks Overview</li>
-  <li>Apache Spark on Azure</li>
-  <li>Notebooks & Data Engineering Workflows</li>
-  <li>Integrating with Data Lake</li>
-</ul>
-
-## 🚀 Part 19: Introduction to Azure DevOps
-<ul>
-  <li>Overview of DevOps</li>
-  <li>Azure Repos & Pipelines</li>
-  <li>Boards, Artifacts, and Test Plans</li>
-</ul>
-
-## 🔁 Part 20: Azure DevOps CI/CD
-<ul>
-  <li>Implementing CI/CD</li>
-  <li>YAML Pipelines</li>
-  <li>Integrating GitHub and Azure Pipelines</li>
-  <li>Deployment to App Services/VMs</li>
-</ul>
-
-## 🐳 Part 21: Azure Kubernetes Service (AKS)
-<ul>
-  <li>AKS Setup</li>
-  <li>Deploying Containers</li>
-  <li>Node Pools and Scaling</li>
-  <li>Networking & Ingress Controllers</li>
-</ul>
-
-## 🧪 Part 22: Azure Project 1 – Full-Stack Deployment
-<ul>
-  <li>Deploying a Full-stack App on Azure VMs</li>
-  <li>Backend + Frontend Setup</li>
-  <li>Networking (NSGs, Load Balancer)</li>
-  <li>Using Bastion and Monitoring</li>
-</ul>
-
-## 🧪 Part 23: Azure Project 2 – CI/CD on AKS
-<ul>
-  <li>CI/CD for Microservices on AKS</li>
-  <li>Creating Docker Images</li>
-  <li>Configuring Helm Charts</li>
-  <li>Using Azure DevOps Pipelines</li>
-</ul>
-
-## 🎯 Part 24: Azure Interview Questions
-<ul>
-  <li>Key Concepts Recap</li>
-  <li>Beginner to Advanced Azure Questions</li>
-  <li>Hands-on Scenarios</li>
-  <li>DevOps & Cloud Interview Prep</li>
-</ul>
-
-## 🔄 Part 25: Azure DevOps Resume Building
-<ul>
-  <li>Resume Tips for Azure & DevOps Roles</li>
-  <li>Highlighting Projects</li>
-  <li>Keywords for ATS</li>
-  <li>Structuring for Freshers & Experienced</li>
-</ul>
-
-## 🌍 Part 26: Azure Integration Services
-<ul>
-  <li>Logic Apps</li>
-  <li>Event Grid</li>
-  <li>Service Bus</li>
-  <li>Hybrid Integration Scenarios</li>
-</ul>
-
-## 🧰 Part 27: Azure API Management
-<ul>
-  <li>API Gateway Basics</li>
-  <li>Creating and Managing APIs</li>
-  <li>Securing and Monitoring APIs</li>
-  <li>Developer Portal Overview</li>
-</ul>
-
-## 🏷️ Part 28: Azure Cost Management & Governance
-<ul>
-  <li>Cost Analysis & Budgets</li>
-  <li>Azure Advisor</li>
-  <li>Tags & Management Groups</li>
-  <li>Azure Policy</li>
-</ul>
-
-## 🧬 Part 29: Azure Backup & Disaster Recovery
-<ul>
-  <li>Azure Backup</li>
-  <li>Site Recovery</li>
-  <li>Vaults and Recovery Services</li>
-  <li>Business Continuity Planning</li>
-</ul>
-
-## 🌐 Part 30: Comparing Azure, AWS, and GCP
-<ul>
-  <li>Global Infrastructure</li>
-  <li>Compute, Storage, Database Comparison</li>
-  <li>Kubernetes & Serverless Comparison</li>
-  <li>IAM, Monitoring, DevOps Tools</li>
-  <li>Pricing & Free Tier Differences</li>
-  <li>Multi-Cloud Use Cases</li>
-</ul>
+## 📺 Follow Along
+If you find these notes helpful, share this repository with others learning Azure Cloud & DevOps!
