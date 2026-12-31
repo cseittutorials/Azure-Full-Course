@@ -1,4 +1,4 @@
-## 🛡️ Part 11: **Azure Security Services**
+## 🛡️ Part 10: **Azure Security Services**
 
 Azure Security Services implement defense-in-depth across posture management, secrets, network perimeters, and data encryption.
 
