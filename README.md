@@ -19,17 +19,17 @@ Whether you are starting from zero cloud knowledge or preparing for real-world A
 
 | Part | Topic | Notes Link |
 | :--- | :--- | :--- |
-| **Part 1** | ☁️ Introduction to Cloud Computing | [View Notes](./01-intro-to-cloud.md) |
-| **Part 2** | 🔷 Introduction to Microsoft Azure | [View Notes](./02-intro-to-azure.md) |
-| **Part 3** | 🆓 Azure Free Tier Account & Cost Management | [View Notes](./03-free-tier-and-cost-management.md) |
+| **Part 1** | ☁️ Introduction to Cloud Computing | [View Notes](./Part 1 Introduction to Cloud.md) |
+| **Part 2** | 🔷 Introduction to Microsoft Azure | [View Notes](./Part 2 Introduction to Azure Cloud.md) |
+| **Part 3** | 🆓 Azure Free Tier Account & Cost Management | [View Notes](./Part 3 Azure Free Tier Account.md) |
 | **Part 4** | 📦 Azure Resources & Resource Manager (ARM) | [View Notes](./04-azure-resources-and-arm.md) |
 | **Part 5** | 💻 Azure Virtual Machines (VMs & VMSS) | [View Notes](./05-virtual-machines.md) |
 | **Part 6** | 🌐 Azure Networking Services (VNet, NSG, Load Balancer) | [View Notes](./06-networking-services.md) |
 | **Part 7** | 🔧 Azure Compute Services (App Service, Functions, Containers) | [View Notes](./07-compute-services.md) |
 | **Part 8** | 🗄️ Azure Storage Services (Blob, Files, Queue, Table) | [View Notes](./08-storage-services.md) |
 | **Part 9** | 🗃️ Azure Database Services (SQL, Cosmos DB, PostgreSQL/MySQL) | [View Notes](./09-database-services.md) |
-| **Part 10** | 🔐 Identity & Access Management (Entra ID, RBAC, Managed Identities) | [View Notes](./10-iam-services.md) |
-| **Part 11** | 🛡️ Azure Security Services (Defender, Key Vault, Firewall) | [View Notes](./11-security-services.md) |
+| **Part 10** | 🛡️ Azure Security Services  (Defender, Key Vault, Firewall) | [View Notes](./Part 10: Azure Security Services.md) |
+| **Part 11** | 🔐 Identity & Access Management  (Entra ID, RBAC, Managed Identities) | [View Notes](./Part 11: Azure IAM.md) |
 | **Part 12** | 📊 Azure Monitor Services (Monitor, Log Analytics, App Insights) | [View Notes](./12-monitor-services.md) |
 | **Part 13** | 🚀 Azure DevOps (Boards, Repos, Pipelines, Artifacts) | [View Notes](./13-azure-devops.md) |
 | **Part 14** | 🔄 Azure Data Factory (ETL/ELT Pipelines & Triggers) | [View Notes](./14-azure-data-factory.md) |
