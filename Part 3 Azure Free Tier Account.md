@@ -1,64 +1,22 @@
-## 🆓 Part 3: **Azure Free Tier Account**
+# 🆓 Part 3: Azure Free Tier Account
 
-The **Azure Free Tier** allows you to explore and test Azure services **at no cost**. It’s ideal for beginners, students, and professionals who want to learn cloud computing hands-on.
+Microsoft Azure offers a Free Tier Account that allows beginners, students, and developers to explore, build, and test cloud services without any upfront cost.
 
----
+🔹 **Setting up a Free Azure Account**
+To create a free account, visit the official Azure portal and sign up using a Microsoft or GitHub account, a phone number for identity verification, and a valid credit or debit card (used strictly for verification—no charges apply unless you manually upgrade to Pay-As-You-Go).
 
-### 🔹 **1. Setting up a Free Azure Account**
+🔹 **Understanding Free Tier Limits**
+- **USD 200 Free Credit** – Valid for the first 30 days to test almost any paid Azure service.
+- **12 Months Free Services** – Popular services available free for a full year (e.g., 750 hours/month of Linux & Windows B1s VMs, 5 GB Blob Storage, 5 GB Azure Files).
+- **Always Free Services** – Over 65+ services that remain free permanently within monthly usage limits (e.g., Azure App Service, Azure Functions, Azure DevOps up to 5 users).
 
-Follow these steps to create your free Azure account:
+🔹 **Cost Management & Budgets**
+- **Cost Analysis** – Track your current spending and forecasted costs directly inside the Azure Portal.
+- **Budgets** – Set a monthly spending limit (e.g., $10 or ₹500) to keep your lab usage under control.
+- **Alerts** – Configure automated email notifications when spending reaches 50%, 80%, or 100% of your budget.
+- **Resource Cleanup** – Always stop or delete unused Virtual Machines, Public IPs, and Resource Groups after practice sessions to avoid unexpected charges.
 
-1. **Visit:** [https://azure.microsoft.com/free](https://azure.microsoft.com/free)
-2. Click on **"Start Free"** or **"Start for Free"** button.
-3. **Sign in** with your Microsoft account (or create one).
-4. Enter required **personal information** (name, country, etc.).
-5. Provide **credit card details** for identity verification (No charges unless you upgrade).
-6. Accept the **terms and conditions**.
-7. Complete the signup and access the **Azure Portal** at [https://portal.azure.com](https://portal.azure.com)
-
-> 🔐 **Note:** You won't be charged unless you manually upgrade your subscription.
-
----
-
-### 🔹 **2. What's Included in the Azure Free Tier?**
-
-| **Category** | **Free for 12 Months** | **Always Free** | **Credits** |
-|--------------|------------------------|------------------|-------------|
-| **Compute** | 750 hours of Linux/Windows B1S VM | — | **$200 credit** for 30 days |
-| **Storage** | 5 GB LRS File Storage | 250 GB SQL DB (with conditions) | — |
-| **Networking** | 15 GB outbound bandwidth | — | — |
-| **Database** | 250 GB SQL Database | Cosmos DB 400 RU/s | — |
-| **AI & ML** | Azure Machine Learning (limited tier) | — | — |
-
-> 🧾 Full list of services: [Azure Free Services](https://azure.microsoft.com/en-us/free/free-account-faq/)
-
----
-
-### 🔹 **3. Cost Management & Budget Setup**
-
-Azure provides built-in tools to help monitor and control costs:
-
-- **Azure Cost Management + Billing**
-  - Track spending
-  - Set alerts and budgets
-  - Forecast usage
-
-- **Steps to Set a Budget:**
-  1. Go to the **Azure Portal**
-  2. Search for **"Cost Management + Billing"**
-  3. Navigate to **"Budgets"**
-  4. Click on **"Add"**, set amount and notification thresholds
-
-- **Enable Spending Alerts** for your free credit:
-  - Get email alerts when you hit 50%, 75%, or 100% of your $200 credit
-
----
-
-### 🔐 **Important Notes**
-- Azure Free Account expires after **30 days** or after you use your **$200 credit**, whichever comes first.
-- After the free credit is used, you must **upgrade manually** to a pay-as-you-go subscription.
-- Always monitor usage to avoid accidental billing if you move beyond free limits.
-
----
-
-> ✅ The Azure Free Tier is a great way to start your **cloud journey risk-free**, practice real-world deployments, and build your resume with hands-on experience.
+🔹 **Best Practices for Beginners**
+- **Use a Dedicated Resource Group** – Put all practice lab resources inside one group (e.g., `rg-practice-lab`) so you can delete everything in a single click.
+- **Choose Free-Tier Eligible Sizes** – Always select sizes like `Standard_B1s` when creating Virtual Machines.
+- **Enable Auto-Shutdown** – Schedule your VMs to shut down automatically every night so they do not burn free hours.
